@@ -29,7 +29,7 @@ function buildSlots(tissues: string[], replicates: string[]): SlotDef[] {
 // Step indicator
 // ---------------------------------------------------------------------------
 
-function StepIndicator({ step, current }: { step: number; current: number }) {
+function StepIndicator({ step: _step, current }: { step: number; current: number }) {
   const labels = ['Upload Files', 'Configure', 'Results']
   return (
     <div className="flex items-center gap-0">
